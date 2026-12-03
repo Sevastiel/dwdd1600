@@ -207,7 +207,6 @@ div.gallery figcaption {
     flex-wrap: wrap-reverse;
     gap: 5px 10px;
     border: solid 2px #3c3e4f;
-    border-radius: 5px;
     padding: .2rem;
     margin: .5rem;
     font-family: 'Questrial', sans-serif;
@@ -224,7 +223,6 @@ div.gallery figcaption {
     font-weight: 500;
     padding: .2rem .8rem .2rem .8rem;
     background-color: #3c3e4f;
-    border-radius: 5px;
 }
 
  .comm [type=text], .comm [type=tel], .comm textarea, .comm [type=mail], .comm select, label {
