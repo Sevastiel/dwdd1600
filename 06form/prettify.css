@@ -225,7 +225,7 @@ div.gallery figcaption {
     background-color: #3c3e4f;
 }
 
- .comm [type=text], .comm [type=tel], .comm textarea, .comm [type=mail], .comm select, label {
+ .comm [type=text], .comm [type=tel], .comm textarea, .comm [type=email], .comm select, label {
     color: #102525;
     width: 10rem;
     border-radius: .3rem;

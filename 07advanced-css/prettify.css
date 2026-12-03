@@ -292,7 +292,7 @@ div.gallery figcaption {
     border-radius: 5px;
 }
 
- .comm [type=text], .comm [type=tel], .comm textarea, .comm [type=mail], .comm select, label {
+ .comm [type=text], .comm [type=tel], .comm textarea, .comm [type=email], .comm select, label {
     color: #102525;
     width: 10rem;
     border-radius: .3rem;
