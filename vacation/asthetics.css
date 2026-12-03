@@ -45,9 +45,10 @@ header img {
 @media only screen and (min-width: 801px) {
     nav {
         background-color: #b395ff;
-        border: 5px solid transparent;
-        block-size: 5rem;
+        border: 5px solid #acedfa;
+        block-size: 4rem;
         text-decoration: none;
+        box-shadow: inset 0px 5px 5px 3px #2d1a69;
     }
 
     nav ul {
@@ -61,7 +62,7 @@ header img {
 
     nav a {
         display: block;
-        padding: 1rem;
+        padding: .5rem 1rem;
         font-size: 1.3rem;
         color: #241821;
         font-weight: 700;
@@ -71,22 +72,26 @@ header img {
     }
 
     nav li.active a {
-        background-color: #acedfa;
+        background-color: #fff9c4;
         color: #443680;
+        border: 2px solid #acedfa;        
+        margin: 3px;
         transform: scale(1.05);
+        box-shadow: 0px 2px 2px 1px #2d1a69;
 
     }
 
     nav li a:hover {
-        color: #2d1a69;
-        background-color: #fff9c4;
+        color: #fff9c4;
+        background-color: #2d1a69;
         border: 2px solid #acedfa;        
         margin: 3px;
         transform: scale(1.05);
+        box-shadow: inset 0px 0px 5px 1px #fff9c4;
     }
 
     nav li.active a:hover {
-        color: #2d1a69;
+        color: #fff9c4;
     }
 }
 
@@ -106,7 +111,7 @@ header img {
     position: fixed;
 }
     nav {
-        background-color: #2d1a69;
+        background-color: #fdfff5;
     }
 
     nav ul {
@@ -137,11 +142,14 @@ header img {
     nav li a:hover {
         color: #fff9c4;
         background-color: #2d1a69;
+        box-shadow: inset 0px 5px 5px 3px #241821;
     }
 
     nav li.active a:hover {
-        color: #b0b8e9;
+        color: #2d1a69;
         background-color: #fff9c4;
+        box-shadow: inset 0px 5px 5px 3px #acedfa;
+
     }
 
 }
