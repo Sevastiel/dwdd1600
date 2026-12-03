@@ -204,11 +204,11 @@ div.gallery figcaption {
 
 .comm fieldset {
     display: block;
-    flex-wrap: wrap;
+    flex-wrap: wrap-reverse;
     gap: 5px 10px;
     border: solid 2px #3c3e4f;
     border-radius: 5px;
-    padding: .5rem;
+    padding: .2rem;
     margin: .5rem;
     font-family: 'Questrial', sans-serif;
     font-weight: 300;
@@ -227,8 +227,7 @@ div.gallery figcaption {
     border-radius: 5px;
 }
 
-.comm select, .comm [type=text], .comm [type=tel], .comm textarea, .comm [type=mail], {
-    border: solid 1px #2a5e41;
+ .comm [type=text], .comm [type=tel], .comm textarea, .comm [type=mail], .comm select, label {
     color: #102525;
     width: 10rem;
     border-radius: .3rem;
@@ -247,7 +246,6 @@ div.gallery figcaption {
 .comm label :focus {
     color: #3c3e4f;
     background-color: #efedff;
-    border-radius: .1rem;
     border: 2px solid #b0b8e9;
 
 }
@@ -255,20 +253,19 @@ div.gallery figcaption {
 .comm label :hover {
     color: #3c3e4f;
     background-color: #efedff;
-    border-radius: .1rem;
     border: 2px solid #b0b8e9;
 
 }
 
 .comm textarea {
     height: .8rem;
-    border:solid 1px #4dab77;
+    border:solid 2px #4dab77;
+    display: block;
 }
 .comm :required{
     background-color: #efedff;
     font-weight: 400;
     border: solid 2px #4dab77;
-    border-radius: .1px;
     color:#3c3e4f
 }
 
