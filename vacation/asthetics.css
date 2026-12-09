@@ -303,6 +303,23 @@ div.intro img {
     border-radius: 0%;
 }
 
+div.review {
+    margin: 0 0 0 10px;
+    width: 100%;
+    display: inline-flex;
+    flex-wrap: wrap;
+}
+
+div.review img{
+    width: auto;
+    height: auto;
+}
+div.review figcaption {
+    text-align: center;
+    font-size: .75rem;
+}
+
+
 /*Gallery stuff*/
 div.gallery {
     display: flex;
