@@ -254,8 +254,8 @@ main ol {
 main ul {
     list-style-type: circle;
     text-decoration-color: #2d1a69;
-    color: #2d1a69
-        padding: 0.2rem 0.2rem 0.2rem 1.5rem;
+    color: #2d1a69;
+    padding: 0.2rem 0.2rem 0.2rem 1.5rem;
 }
 
 main li {
