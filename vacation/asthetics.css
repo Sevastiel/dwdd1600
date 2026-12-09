@@ -8,8 +8,10 @@ body {
     font-optical-sizing: auto;
     font-weight: 400,700;
     font-style: normal;
-    margin: 0;
-    background-color: #fdfff5;
+    margin: 0rem;
+    padding: 0rem;
+    border: 0rem;
+    background-image: linear-gradient(to bottom, #b395ff, #fdfff5);
     accent-color: #acedfa;
 }
 
@@ -43,6 +45,7 @@ header img {
 
 /*Big Nav*/
 @media only screen and (min-width: 801px) {
+
     nav {
         background-color: #b395ff;
         border: 5px solid #acedfa;
@@ -88,6 +91,10 @@ header img {
         margin: 3px;
         transform: scale(1.05);
         box-shadow: inset 0px 0px 5px 1px #fff9c478;
+        -webkit-transition: background-color 100ms ease-in-out;
+        -moz-transition: background-color 100ms ease-in-out;
+        -o-transition: background-color 100ms ease-in-out;
+        transition: background-color 100ms ease-in-out;
     }
 
     nav li.active a:hover {
@@ -122,7 +129,6 @@ header img {
     nav a {
         display: block;
         padding: .2rem 1rem;
-   
         text-decoration: none;
         border: solid .1rem #fdfff5;      
         border-radius: .3rem;
@@ -143,6 +149,10 @@ header img {
         color: #fff9c4;
         background-color: #2d1a69;
         box-shadow: inset 0px 5px 5px 3px #14093856;
+        -webkit-transition: background-color 100ms ease-in-out;
+        -moz-transition: background-color 100ms ease-in-out;
+        -o-transition: background-color 100ms ease-in-out;
+        transition: background-color 100ms ease-in-out;
     }
 
     nav li.active a:hover {
@@ -158,81 +168,101 @@ header img {
 
 /*Main ashi*/
 main {
-    padding: 1rem 10px;
+    background-color: #fdfff5;
+max-width: auto;
+
+
 }
 
 main h1 {
     font-style: normal;
-    background-color: #b395ff;
     border-radius: 3px;
-    text-align: Left;
+    text-align: center;
+    letter-spacing: .2rem;
     color: #241821;
-    padding: .5rem;
+    padding: 2rem 1rem 1rem 1rem;
     margin: 0;
     border: none;
-    background-image: linear-gradient(to right, #acedfa, #fdfff5);
+    background-color:#acedfa60;
+
 }
 
 main h2 {
-    color: #241821;
+    color: #2d1a69;
     margin-bottom: 0;
+    padding: 0.2rem 0.2rem 0.2rem 1.5rem;
     font-size: 1.8rem;
 }
 
 main h3 {
     color: #241821;
-    margin-bottom: 0;
-    font-size: 1.5rem;
+    margin: 1rem 0rem .5rem 0rem;
+    font-size: 1.4rem;
     text-decoration: underline;
     text-decoration-color: #b395ff;
+    text-align: center;
+    padding: 0rem;
 }
 
 main h4 {
     color: #241821;
     margin-bottom: 0;
     font-size: 1.5rem;
+    padding: 0.2rem 0.2rem 0.2rem 1.5rem;
 }
 
 main p {
     margin: .3rem;
-    color: #241821
+    color: #241821;
+    padding: 0.2rem 0.2rem 0.2rem 1.5rem;
 }
 
 /*Da lists*/
-main dl dt {
+main dl {
+    text-decoration-color: #2d1a69;
+    color: #2d1a69;
+    font-weight: 700;
+    font-size: 1.1rem;
+    padding: 0.2rem 0.2rem 0.2rem 1.5rem;
+}
+
+main dt {
     text-decoration-color: #2d1a69;
     color: #2d1a69;
     font-weight: 700;
     margin-top: 1rem;
     font-size: 1rem;
+    padding: 0.2rem 0.2rem 0.2rem 1.5rem;
 }
 
-main dl dd {
-    text-decoration-color: #2d1a69;
-    text-decoration-style: dashed;
+main dd {
     color: #241821;
     font-size: 1rem;
     margin-left: 1rem;
     margin-top: .2rem;
+    padding: 0.2rem 0.2rem 0.2rem 1.5rem;
 }
 
-main ol li {
+main ol {
     text-decoration-color: #2d1a69;
     color: #241821;
     font-size: 1rem;
     margin-left: .5rem;
-    padding: .2rem;
+    padding: 0.2rem 0.2rem 0.2rem 1.5rem;
 }
 
 main ul {
     list-style-type: circle;
     text-decoration-color: #2d1a69;
+    color: #2d1a69
+        padding: 0.2rem 0.2rem 0.2rem 1.5rem;
 }
 
-main ul li {
-    text-decoration-color: #2d1a69;
-    margin-bottom: .5rem;
+main li {
     font-size: 1rem;
+    margin-left: .5rem;
+    padding: 0.2rem 0.2rem 0.2rem 1.5rem;
+    text-decoration-color: #2d1a69
 }
 
 /*Main additives*/
@@ -265,27 +295,12 @@ main a:hover {
 }
 
 /*main image stuff*/
-figure.about {
-    margin: 0 0 0 2px;
-    width: 20%;
-    float: right;
-}
 
-figure.about img {
+div.intro img {
     width: 100%;
-    height: auto;
-}
-
-figure.about figcaption {
-    text-align: center;
-    font-size: .75rem;
-    margin: 0;
-}
-
-.soul {
-    width: 100%;
-    height: auto;
-    padding-top: 1rem;
+    float: center;
+    height: 100%;
+    border-radius: 0%;
 }
 
 /*Gallery stuff*/
@@ -317,9 +332,9 @@ div.gallery figcaption {
 }
 
 
-/*Comma page*/
+/*Contact page*/
 
-.comm fieldset {
+.com fieldset {
     display: block;
     flex-wrap: wrap-reverse;
     gap: 5px 10px;
@@ -334,7 +349,7 @@ div.gallery figcaption {
     background-color: #f9fdff;
 }
 
-.comm legend {
+.com legend {
     color: #acedfa;
     font-size: .9rem;
     font-style: italic;
@@ -344,11 +359,11 @@ div.gallery figcaption {
     border-radius: 5px;
 }
 
-.comm [type=text],
-.comm [type=tel],
-.comm textarea,
-.comm [type=email],
-.comm select,
+.com [type=text],
+.com [type=tel],
+.com textarea,
+.com [type=email],
+.com select,
 label {
     color: #102525;
     width: 10rem;
@@ -359,40 +374,40 @@ label {
     border: 2px solid #102525
 }
 
-.comm label {
+.com label {
     color: #241821;
     display: block;
     border: 2px solid #f9fdff
 }
 
-.comm label :focus {
+.com label :focus {
     color: #241821;
     background-color: #fdfff5;
     border: 2px solid #b395ff;
 
 }
 
-.comm label :hover {
+.com label :hover {
     color: #241821;
     background-color: #fdfff5;
     border: 2px solid #b395ff;
 
 }
 
-.comm textarea {
+.com textarea {
     height: .8rem;
     border: solid 2px #b395ff;
     display: block;
 }
 
-.comm :required {
+.com :required {
     background-color: #fdfff5;
     font-weight: 400;
     border: solid 2px #b395ff;
     color: #241821
 }
 
-.comm [type=submit] {
+.com [type=submit] {
     background-color: #fdfff5;
     border: solid 5px;
     border-color: #b395ff;
@@ -404,7 +419,7 @@ label {
     font-size: 1rem;
 }
 
-.comm [type=submit]:hover {
+.com [type=submit]:hover {
     color: #b395ff;
     background-color: #102525;
     border-color: #b395ff;
