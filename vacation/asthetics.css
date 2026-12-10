@@ -326,6 +326,7 @@ div.des {
     align-items: center;
     align-content: center;
     text-align: center;
+    margin: auto;
     background-image: linear-gradient(to bottom, #fdfff5, #16161D);
 }
 
@@ -353,8 +354,10 @@ div.des :hover {
 div.des figure {
     border: .2rem solid #14093856;
     width: 15rem;
+    height: 20rem;
     background-color: #fdfff5;
     padding: 1rem;
+    margin: auto;
 }
 /*End des*/
 
