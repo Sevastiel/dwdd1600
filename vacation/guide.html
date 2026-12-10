@@ -6,9 +6,10 @@
     <meta name="author" content="Sev Bernards">
     <meta name="description" content="Welcome Home">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cuprum:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cuprum:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="asthetics.css">
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <title>Lini's Liminal Leaves</title>
@@ -19,28 +20,85 @@
     <header>
         <img src="images/favicon-32x32.png" alt="Logo for Lini's Liminal Leaves" width="32" height="32">
         <span> Lini's Liminal Leaves</span>
-         
+
     </header>
     <!-- Nav-->
-   <div class="nv">
- <nav>
-        <ul>
-            <li> <a href="index.html">Home</a></li>
-            <li> <a href="place.html">Destinations</a></li>
-            <li> <a href="path.html">Packages</a></li>
-            <li class="active"> <a href="guide.html">Contact Us!</a></li>
-        </ul>
-    </nav>
-   </div>
-   
+    <div class="nv">
+        <nav>
+            <ul>
+                <li> <a href="index.html">Home</a></li>
+                <li> <a href="place.html">Destinations</a></li>
+                <li> <a href="path.html">Packages</a></li>
+                <li class="active"> <a href="guide.html">Contact Us!</a></li>
+            </ul>
+        </nav>
+    </div>
+
     <!-- ait now content-->
     <main>
- 
+        <main>
+            <h1>DECLARATION OF DESIRE FORM</h1>
+            <form method="get" class="com" action="thanks.html">
+                <fieldset>
+                    <legend>How shall we refer to you?</legend>
+                    <label> Preferred name*<input type="text" name="name" required> </label>
+                    <label> First Name<input type="text" name="fname"> </label>
+                    <label> Last Name <input type="text" name="lname"> </label>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Where shall we go?</legend>
+                    <label><input type="checkbox" name="dream" value="chosen">Dreamcore</label>
+                    <label><input type="checkbox" name="ffe" value="chosen">The Complex: Found Footage / Expedition</label>
+                    <label><input type="checkbox" name="cres" value="chosen">Control / C.Resonant</label>
+                    <label><input type="checkbox" name="stan" value="chosen">The Stanley Parable</label>
+                    <label><input type="checkbox" name="splm" value="chosen">Superliminal</label>
+                    <label><input type="checkbox" name="pools" value="chosen">Pools</label>
+                    <label><input type="checkbox" name="ane" value="chosen">Anemoiapolis</label>
+                    <label><input type="checkbox" name="lomo" value="chosen">Lomography</label>
+                    <label><input type="checkbox" name="ofc" value="chosen">The Office Rooms</label>
+                    <label><input type="checkbox" name="ptl" value="chosen">Portal /P.2</label>
+
+                </fieldset>
+                <fieldset>
+                    <legend>What Package Tier?*</legend>
+                    <label><input type="radio" name="light" value="1" required>Basic</label>
+                    <label><input type="radio" name="light" value="2" required>Deluxe</label>
+                    <label><input type="radio" name="light" value="3" required>True Vitae</label>
+                    <label><input type="radio" name="light" value="0" required>Unsure</label>
+                </fieldset>
+
+
+
+                <fieldset>
+                    <legend>Have a loose time frame in mind?</legend>
+                    <label><select name="time">
+                            <option value="none">Time select</option>
+                            <option value="now">Take me today</option>
+                            <option value="weekend">This weekend, please</option>
+                            <option value="soon">A week or two, maybe?</option>
+                            <option value="lesssoon">A few months out</option>
+                        </select>
+                    </label>
+                </fieldset>
+                        <fieldset>
+                    <legend>And how shall we get back to you?</legend>
+                    <label> E-mail* <input type="email" name="email" required placeholder="run@to.us"> </label>
+                    <label> Phone <input type="tel" name="phone" placeholder="667-665-4444"> </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Extra comments?</legend> <label> <textarea name="comments"></textarea></label>
+                </fieldset>
+                <input type="submit" value="If that is all, shall we?">
+            </form>
+        </main>
     </main>
     <!-- and feets :)-->
     <footer class="footer">
         <p>&copy; 2026 &bull; Sev Bernards &bull; Web Essentials</p>
-        
+
     </footer>
 </body>
 

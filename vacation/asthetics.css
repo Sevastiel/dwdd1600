@@ -11,11 +11,11 @@ body {
     margin: 0rem;
     padding: 0rem;
     border: 0rem;
-    background-image: linear-gradient(to bottom, #b395ff, #fdfff5);
+    background-image: linear-gradient(to bottom, #b395ff, #16161D);
     accent-color: #acedfa;
 }
 
-/* Hex codes - #fdfff5 (Almost white) - #fff9c4 (Soft yellow) - #acedfa (Sky blue) - #b395ff (Fading purple) - #2d1a69 (Lost Twilight) - #241821 (Close your eyes) - #26136956 (Listen to the Shadows) - #fff9c478 (And forget the light) */
+/* Hex codes - #fdfff5 (Almost white) - #fff9c4 (Soft yellow) - #acedfa (Sky blue) - #b395ff (Fading purple) - #2d1a69 (Lost Twilight) - #241821 (Close your eyes) - #26136956 (Listen to the Shadows) - #fff9c478 (And forget the light) - #16161D (And dream of something else)*/
 
 /*Header and so forth*/
 header {
@@ -367,12 +367,13 @@ div.gallery figcaption {
 }
 
 .com legend {
-    color: #acedfa;
+    color: #16161D;
     font-size: .9rem;
     font-style: italic;
     font-weight: 500;
     padding: .2rem .8rem .2rem .8rem;
-    background-color: #241821;
+    background-color: #fff9c4;
+    border: 2px solid #b395ff;
     border-radius: 5px;
 }
 
@@ -382,30 +383,30 @@ div.gallery figcaption {
 .com [type=email],
 .com select,
 label {
-    color: #102525;
+    color: #16161D;
     width: 10rem;
     border-radius: .3rem;
     font-family: 'Questrial', sans-serif;
     font-weight: 300;
     float: bottom;
-    border: 2px solid #102525
+    border: 2px solid #16161D
 }
 
 .com label {
-    color: #241821;
+    color: #16161D;
     display: block;
     border: 2px solid #f9fdff
 }
 
 .com label :focus {
-    color: #241821;
+    color: #16161D;
     background-color: #fdfff5;
     border: 2px solid #b395ff;
 
 }
 
 .com label :hover {
-    color: #241821;
+    color: #b395ff;
     background-color: #fdfff5;
     border: 2px solid #b395ff;
 
@@ -437,9 +438,9 @@ label {
 }
 
 .com [type=submit]:hover {
-    color: #b395ff;
-    background-color: #102525;
-    border-color: #b395ff;
+    color: #16161D;
+    background-color: #acedfa;
+    border-color: #fff9c478;
 }
 
 
