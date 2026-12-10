@@ -417,6 +417,7 @@ margin: 1.5rem 1rem 1rem 1rem;
 @media only screen and (max-width: 1000px) {
     div.pack{
 border-bottom:3rem solid #16161D;
+border-top: .5rem solid #16161D;
     }
 
 div.pack img{
@@ -431,7 +432,7 @@ div.price {
     display: block;
     margin: 0;
     text-align: center;
-    border: 1px solid#b395ff;
+    border: .2rem solid#b395ff;
     padding: 0;
     clear: both;
     overflow: auto;
@@ -444,13 +445,13 @@ div.price {
 /*Contact page*/
 
 .com fieldset {
-    display: inline-flex;
+    display: block;
     flex-wrap: wrap-reverse;
     gap: 5px 10px;
     border: solid 2px #2d1a69;
     border-radius: 5px;
     padding: .2rem;
-    margin: .5rem;
+    margin: .5rem .5rem .5rem 1rem;
     font-family: 'Questrial', sans-serif;
     font-weight: 300;
     font-size: .9rem;
