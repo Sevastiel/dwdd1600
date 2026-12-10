@@ -298,8 +298,13 @@ div.intro img {
 div.review {
     margin: 0 0 0 10px;
     width: 100%;
-    display: inline-flex;
+    display: block;
     flex-wrap: wrap;
+    align-content: center;
+    column-count: 3;
+    column-fill: balance;
+    text-align: center;
+    
 }
 
 div.review img {
@@ -308,8 +313,14 @@ div.review img {
 }
 
 div.review figcaption {
-    text-align: center;
     font-size: .75rem;
+}
+
+div.review figure {
+    align-items: center;
+
+    margin: auto;
+    padding: 1rem;
 }
 
 
