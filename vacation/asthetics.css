@@ -324,33 +324,52 @@ div.review figcaption {
 
 
 /*Destination stuff*/
+
 div.des {
+    column-count: 20rem 2;
+    column-fill: balance;
+    column-gap: 2rem;
+    white-space: wrap;
     display: flex;
     flex-wrap: wrap;
     gap: 20px 10px;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    background-image: linear-gradient(to bottom, #fdfff5, #16161D);
 }
 
 div.des img {
-    width: 100%;
-    height: auto;
+    max-width: 25rem;
+    height: 200px;
     margin: .2rem;
+    display: flex;
+    overflow: hidden;
+    object-fit: cover;
 }
 
-div.des figure {
-    margin: 0;
-}
 
 div.des figcaption {
-    text-align: center;
     padding: 0%;
     font-size: 1rem;
     color: #102525;
 }
 
-.des img:hover {
-    box-shadow: 0px 0px 10px rgba(0, 0, 0, .8);
+div.des :hover {
+    transition: 200ms ease-in-out;
+    box-shadow: 0px 0px 10px #26136956;
+    transform: scale(1.05);
+}
+div.des figure {
+    border: .2rem solid #14093856;
+    width: 15rem;
+    background-color: #fdfff5;
+    padding: 1rem;
 }
 /*End des*/
+
+
+
 
 /*Videos!*/
 div.vid {
@@ -416,7 +435,6 @@ div.price {
     padding: 0;
     clear: both;
     overflow: auto;
-
 }
 /**/
 /*Package enddddd*/
