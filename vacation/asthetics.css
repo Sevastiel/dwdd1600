@@ -6,7 +6,7 @@
 body {
     font-family: "cuprum", sans-serif;
     font-optical-sizing: auto;
-    font-weight: 400,700;
+    font-weight: 400, 700;
     font-style: normal;
     margin: 0rem;
     padding: 0rem;
@@ -24,7 +24,7 @@ header {
     vertical-align: middle;
 }
 
-header span{
+header span {
     color: #2d1a69;
     font-size: 1.5rem;
     font-weight: 700;
@@ -77,7 +77,7 @@ header img {
     nav li.active a {
         background-color: #fff9c4;
         color: #443680;
-        border: 2px solid #acedfa;        
+        border: 2px solid #acedfa;
         margin: 3px;
         transform: scale(1.05);
         box-shadow: 0px 2px 2px 1px #26136956;
@@ -87,7 +87,7 @@ header img {
     nav li a:hover {
         color: #fff9c4;
         background-color: #2d1a69;
-        border: 2px solid #acedfa;        
+        border: 2px solid #acedfa;
         margin: 3px;
         transform: scale(1.05);
         box-shadow: inset 0px 0px 5px 1px #fff9c478;
@@ -111,12 +111,14 @@ header img {
         text-align: center;
         padding: .5rem;
     }
-header img {
-    clear: left;
-    margin: 0;
-    left: .5rem;
-    position: fixed;
-}
+
+    header img {
+        clear: left;
+        margin: 0;
+        left: .5rem;
+        position: fixed;
+    }
+
     nav {
         background-color: #fdfff5;
     }
@@ -130,14 +132,14 @@ header img {
         display: block;
         padding: .2rem 1rem;
         text-decoration: none;
-        border: solid .1rem #fdfff5;      
+        border: solid .1rem #fdfff5;
         border-radius: .3rem;
         font-size: 1.2rem;
         color: #2d1a69;
         font-weight: 700;
         text-align: center;
         background-color: #b395ff;
-  
+
     }
 
     nav li.active a {
@@ -169,7 +171,7 @@ header img {
 /*Main ashi*/
 main {
     background-color: #fdfff5;
-max-width: auto;
+    max-width: auto;
 
 
 }
@@ -183,7 +185,7 @@ main h1 {
     padding: 2rem 1rem 1rem 1rem;
     margin: 0;
     border: none;
-    background-color:#acedfa60;
+    background-color: #acedfa60;
 
 }
 
@@ -310,17 +312,18 @@ div.review {
     flex-wrap: wrap;
 }
 
-div.review img{
+div.review img {
     width: auto;
     height: auto;
 }
+
 div.review figcaption {
     text-align: center;
     font-size: .75rem;
 }
 
 
-/*Gallery stuff*/
+/*Destination stuff*/
 div.des {
     display: flex;
     flex-wrap: wrap;
@@ -347,6 +350,7 @@ div.des figcaption {
 .des img:hover {
     box-shadow: 0px 0px 10px rgba(0, 0, 0, .8);
 }
+/*End des*/
 
 /*Videos!*/
 div.vid {
@@ -358,9 +362,62 @@ div.vid {
     padding: 1rem;
     align-items: center;
     margin: auto;
-
 }
 /*End Videos!*/
+
+/*Packages stuff :D*/
+
+/*Big Vers*/
+@media only screen and (min-width: 801px) {
+
+div.pack {
+margin: 2rem;
+padding: .5rem .5rem;
+border: .5rem solid #16161D;
+vertical-align: middle;
+height: 25rem;
+
+
+}
+
+div.pack img {
+    float: left;
+    clear: left;
+max-width: 100%;
+height: 200px;
+margin: 1rem 1rem 1rem 0rem;
+padding: 0rem;
+vertical-align: middle;
+border-radius: 1rem;
+overflow: hidden;
+}
+div.pack p {
+margin: 1.5rem 1rem 1rem 1rem;
+}
+}
+
+/*Little Vers*/
+@media only screen and (max-width: 800px) {
+    div.pack{
+border-bottom:3rem solid #16161D;
+    }
+}
+
+div.price {
+    align-items: justify;
+    display: block;
+    margin: 0;
+    text-align: center;
+    border: 1px solid#b395ff;
+    padding: 0;
+    clear: both;
+    overflow: auto;
+
+}
+/**/
+/*Package enddddd*/
+
+
 
 /*Contact page*/
 
@@ -456,32 +513,6 @@ label {
     border-color: #fff9c478;
 }
 
-
-/*table stuff here*/
-table.price {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-table.price th {
-    background-color: #102525;
-    color: #b395ff;
-    padding: .6rem 2%;
-    text-align: left;
-}
-
-table.price td {
-    color: #241821;
-    padding: .4rem 2%;
-}
-
-table.price tr:nth-child(odd) {
-    background-color: #fdfff5;
-}
-
-table.price tr:hover {
-    background-color: #b395ff;
-}
 
 /*Footer now*/
 footer {
