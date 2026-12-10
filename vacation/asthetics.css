@@ -91,9 +91,6 @@ header img {
         margin: 3px;
         transform: scale(1.05);
         box-shadow: inset 0px 0px 5px 1px #fff9c478;
-        -webkit-transition: background-color 100ms ease-in-out;
-        -moz-transition: background-color 100ms ease-in-out;
-        -o-transition: background-color 100ms ease-in-out;
         transition: background-color 100ms ease-in-out;
     }
 
@@ -151,9 +148,6 @@ header img {
         color: #fff9c4;
         background-color: #2d1a69;
         box-shadow: inset 0px 5px 5px 3px #14093856;
-        -webkit-transition: background-color 100ms ease-in-out;
-        -moz-transition: background-color 100ms ease-in-out;
-        -o-transition: background-color 100ms ease-in-out;
         transition: background-color 100ms ease-in-out;
     }
 
@@ -171,9 +165,6 @@ header img {
 /*Main ashi*/
 main {
     background-color: #fdfff5;
-    max-width: auto;
-
-
 }
 
 main h1 {
@@ -300,7 +291,6 @@ main a:hover {
 
 div.intro img {
     width: 100%;
-    float: center;
     height: 100%;
     border-radius: 0%;
 }
@@ -326,7 +316,7 @@ div.review figcaption {
 /*Destination stuff*/
 
 div.des {
-    column-count: 20rem 2;
+    column-count: 2;
     column-fill: balance;
     column-gap: 2rem;
     white-space: wrap;
@@ -375,7 +365,7 @@ div.des figure {
 div.vid {
     display: block;
     border: 1rem solid#16161D;
-    max-width: auto;
+    max-width: 100%;
     justify-content: center;
     background-color: #16161D;
     padding: 1rem;
@@ -428,7 +418,7 @@ div.pack img{
 }
 }
 div.price {
-    align-items: justify;
+    align-items: center;
     display: block;
     margin: 0;
     text-align: center;
@@ -481,7 +471,6 @@ label {
     border-radius: .3rem;
     font-family: 'Questrial', sans-serif;
     font-weight: 300;
-    float: bottom;
     border: 2px solid #16161D
 }
 
